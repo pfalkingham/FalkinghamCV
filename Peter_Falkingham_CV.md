@@ -297,7 +297,12 @@ PI: M. Bennett (Bournemouth University)
 *Keynote/Plenary presentations marked with* ★  
 *Invited/Symposium presentations marked with* ☆
 
+### **2027**
+- Hatala, K.G., **Falkingham, P.L.**, Gatesy, S.M., and Manafzadeh, A.R. Biplanar X-ray approaches for inferring function from track and skeletal morphology. Annual Meeting of the American Association of Biological Anthropologists, Philadelphia, USA.
+
 ### **2026**
+- Nicholls, E.L., Butler, R.J., Edgar, K.M., **Falkingham, P.L.**, Murdock, D.J.E. Footsteps Through Time: Expansion and Re-Evaluation of UK's Largest Dinosaur Tracksite. The 7th International Palaeontological Congress, Cape Town, South Africa.
+- **Falkingham, P.L.** Tracksformers - Robots in the lab. MorphUpNorth, Liverpool, UK
 - ☆ **Falkingham, P.L.** and Prescott, N.P. Dinosaur tracks from the inside out. Bruker XRM user meeting, Cambridge, UK.
 - ☆ **Falkingham, P.L.** and Lowes, R.J. Blender XROMM Toolkit. Society of Experimental Biology Annual Meeting, Florence, Italy
 - Lowes, R.J., Jannel, A., Griffin, B.W., Prescott, T.L. and **Falkingham, P.L.** Digital range of motion analysis is sensitive to 
