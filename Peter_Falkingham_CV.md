@@ -449,7 +449,16 @@ subjective steps in joint model construction. Society of Experimental Biology An
 
 - Github: https://github.com/pfalkingham
 - Blender addons: https://extensions.blender.org/author/3247/ 
+- RustXMALab: https://github.com/pfalkingham/RustXMALab — A rewrite of XMALab in Rust for marker-based XROMM
+- XMALab: https://github.com/XROMMPackages/xmalab — Software for analysing XROMM data; taken over as maintainer in 2023
 - Budka, M. Bakirov, R., Deng, S., **Falkingham, P.L.**, Reynolds, S.C., Bennett, M.R. (2016). DigTrace [Computer Software]. Bournemouth University. Version 1.0.
+
+---
+
+## Certifications & Professional Development
+
+- **2026** — *How to Simulate, Train, Validate, and Deploy an End-to-End Robotics Workflow With NVIDIA Isaac* — Full-day instructor-led workshop, NVIDIA GTC Berlin (October 2026)
+- **2026** — *Your Agent Doesn't Get Root: Governing AI Actions With n8n and NVIDIA NemoClaw* — Hands-on training lab, NVIDIA GTC Berlin (October 2026)
 
 ---
 
@@ -612,7 +621,7 @@ Supervisor of undergraduate and taught masters research projects covering: finit
 
 ---
 
-**Last updated:** February 2026
+**Last updated:** December 2026
 
 ---
 
